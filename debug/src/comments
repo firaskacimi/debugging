@@ -1,0 +1,12 @@
+✅ Debugging Report
+
+Issue: The Profile component accessed 'this.state.age' without defining state.
+Tool used: React Developer Tools (Chrome)
+Steps:
+- Opened the component tree
+- Inspected the 'Profile' component
+- Observed undefined state
+- Fixed by initializing state in the constructor
+- Verified the state is now defined and rendered correctly
+
+Status: ✅ Fixed and working
